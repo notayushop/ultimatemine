@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en" data-base="../">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Minecraft Clients Directory – UltimateMine</title>
+  <meta name="description" content="Discover Minecraft clients, explore their features, check compatibility and find the right client for your gameplay.">
+  <link rel="canonical" href="https://ultimatemine.in/clients/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="UltimateMine">
+  <meta property="og:title" content="Minecraft Clients Directory – UltimateMine">
+  <meta property="og:description" content="Discover Minecraft clients and find the right one for your gameplay.">
+  <meta property="og:url" content="https://ultimatemine.in/clients/">
+  <meta property="og:image" content="https://ultimatemine.in/assets/logo.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Minecraft Clients Directory – UltimateMine">
+  <meta name="twitter:description" content="Discover Minecraft clients and find the right one for your gameplay.">
+  <meta name="twitter:image" content="https://ultimatemine.in/assets/logo.png">
+
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../index.html" class="logo" aria-label="UltimateMine home">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect x="1" y="1" width="30" height="30" rx="7" fill="url(#lg2)"/>
+        <path d="M16 8 L24 12 L24 20 L16 24 L8 20 L8 12 Z" fill="none" stroke="#041018" stroke-width="2" stroke-linejoin="round"/>
+        <defs><linearGradient id="lg2" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs>
+      </svg>
+      <span class="logo-text">Ultimate<span class="logo-accent">Mine</span></span>
+    </a>
+
+    <nav class="nav-menu" id="nav-menu">
+      <a href="../index.html" class="nav-link">Home</a>
+      <a href="./" class="nav-link">Clients</a>
+      <a href="../index.html#about" class="nav-link">About Us</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="header-search">
+        <button class="search-toggle-btn" aria-label="Open search" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+        </button>
+        <form class="header-search-form" role="search" hidden>
+          <input type="search" placeholder="Search clients..." aria-label="Search clients">
+        </form>
+      </div>
+      <button class="hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============================================================
+       PAGE HERO
+       ============================================================ -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Minecraft Clients</h1>
+      <p>Discover Minecraft clients, explore their features, check compatibility and find the right client for your gameplay.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SEARCH + FILTERS
+       ============================================================ -->
+  <div class="search-filters">
+    <div class="container">
+      <div class="search-bar" id="search">
+        <span class="search-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+        </span>
+        <input type="search" id="client-search" placeholder="Search clients by name or description…" aria-label="Search clients">
+        <button class="clear-btn" type="button" aria-label="Clear search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <div class="filters-row">
+        <div class="filter-group">
+          <center><label for="filter-edition">Edition</label></center>
+          <select id="filter-edition" class="filter-select">
+            <option value="">All Editions</option>
+            <option value="java">Java</option>
+            <option value="bedrock">Bedrock</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-platform">Platform</label>
+          <select id="filter-platform" class="filter-select">
+            <option value="">All Platforms</option>
+            <option value="windows">Windows</option>
+            <option value="macos">macOS</option>
+            <option value="linux">Linux</option>
+            <option value="android">Android</option>
+            <option value="ios">iOS</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-category">Category</label>
+          <select id="filter-category" class="filter-select">
+            <option value="">All Categories</option>
+            <option value="pvp">PvP</option>
+            <option value="performance">Performance</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       RECENTLY ADDED
+       ============================================================ -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head-left">
+          <span class="section-eyebrow">Fresh Picks</span>
+          <h2>Recently Added</h2>
+        </div>
+      </div>
+
+      <div class="clients-grid" data-render="recent"></div>
+  </section>
+
+  <!-- ============================================================
+       ALL CLIENTS
+       ============================================================ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head-left">
+          <span class="section-eyebrow">Full Directory</span>
+          <h2>All Clients</h2>
+        </div>
+      </div>
+
+      <div class="clients-grid" data-render="all"></div>
+
+      <!-- Empty state (auto-toggled by JS) -->
+      <div class="empty-state">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+        <h3>No clients found</h3>
+        <p>Try another search or clear the filters.</p>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="../index.html" class="logo" aria-label="UltimateMine home">
+          <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="1" y="1" width="30" height="30" rx="7" fill="url(#lgf2)"/>
+            <path d="M16 8 L24 12 L24 20 L16 24 L8 20 L8 12 Z" fill="none" stroke="#041018" stroke-width="2" stroke-linejoin="round"/>
+            <defs><linearGradient id="lgf2" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs>
+          </svg>
+          <span class="logo-text">Ultimate<span class="logo-accent">Mine</span></span>
+        </a>
+        <p>An independent discovery platform for Minecraft clients.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="./">Browse Clients</a></li>
+          <li><a href="../index.html#about">About Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#privacy">Privacy Policy</a></li>
+          <li><a href="#terms">Terms &amp; Conditions</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="./">Java Clients</a></li>
+          <li><a href="./">Bedrock Clients</a></li>
+          <li><a href="./">PvP Clients</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-disclaimer">
+      UltimateMine is an independent directory. We are not affiliated with, endorsed by, or partnered with Mojang Studios, Microsoft, or any Minecraft client developer listed on this website. All client names, logos, and trademarks are the property of their respective owners.
+    </p>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> UltimateMine. All rights reserved.</span>
+      <span>Made for the Minecraft community</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+</button>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="../js/clients-data.js"></script>
+<script src="../js/script.js"></script>
+</body>
+</html>
