@@ -7,26 +7,14 @@
 
 const clientDatabase = [
   {
-    id: "lunar-client", // URL slug (HTML file ka naam)
-    name: "Lunar Client",
+    id: "apollon-client", // URL slug (HTML file ka naam)
+    name: "Apollon Client",
     desc: "A performance-focused Minecraft Java client popular for PvP, FPS boosts and customization.",
-    edition: "java", // java ya bedrock
-    editionLabel: "Java Edition",
-    platforms: ["Windows", "macOS", "Linux"],
-    category: "pvp,performance", // pvp ya performance
-    logo: "lunar-logo.png", // assets/clients/ folder mein rakhein
-    color: "#3b82f6",
-    section: "recent"
-  },
-  {
-    id: "Apollon Client", // URL slug (HTML file ka naam)
-    name: "ApollonClient",
-    desc: "A performance-focused Minecraft Java client popular for PvP, FPS boosts and customization.",
-    edition: "java", // java ya bedrock
-    editionLabel: "Java Edition",
-    platforms: ["Windows", "macOS", "Linux"],
-    category: "pvp,performance", // pvp ya performance
-    logo: "lunar-logo.png", // assets/clients/ folder mein rakhein
+    edition: "MCPE/Bedrock", // java ya bedrock
+    editionLabel: "Pocket Edition",
+    platforms: ["Android", "IOS",],
+    category: "utility","pvp", // pvp ya performance
+    logo: "apollon-logo.png", // assets/clients/ folder mein rakhein
     color: "#3b82f6",
     section: "recent"
   },
