@@ -6,6 +6,18 @@
    ============================================================ */
 
 const clientDatabase = [
+     {
+    id: "apollon-client",
+    name: "Apollon Client",
+    desc: "Apollon Client is a modified utility client for Minecraft Pocket Edition (MCPE) and Bedrock Edition ...",
+    edition: "mcpe / bedrock",
+    editionLabel: "MCPE / BEDROCK",
+    platforms: ["Android 7.0+"],
+    category: "pvp",
+    logo: "apollon-logo.png",
+    color: "#22d3ee",
+    section: "recent"
+  },
   {
     id: "apollon-client", // URL slug (HTML file ka naam)
     name: "Apollon Client",
