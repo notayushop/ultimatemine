@@ -4,58 +4,51 @@
 (function () {
   'use strict';
 
-  /* ---------- 0. Dynamic Card Renderer ---------- */
-  function renderClientCards() {
-    const containers = document.querySelectorAll('[data-render]');
-    if (containers.length === 0 || typeof clientDatabase === 'undefined') return;
+  /* ---------- 0. Dynamic Card Renderer (Simplified) ---------- */
+function renderClientCards() {
+  const containers = document.querySelectorAll('[data-render]');
+  if (containers.length === 0 || typeof clientDatabase === 'undefined') return;
 
-    // Base path detect karein (index.html ke liye '' aur clients folder ke liye '../')
-    const basePath = document.documentElement.getAttribute('data-base') || '';
+  // Base path detect karein (index.html ke liye '' aur clients folder ke liye '../')
+  const basePath = document.documentElement.getAttribute('data-base') || '';
 
-    containers.forEach(container => {
-      const section = container.getAttribute('data-render');
-      let clientsToRender = clientDatabase;
+  containers.forEach(container => {
+    // Ab koi filtering nahi, saare clients render honge
+    clientDatabase.forEach(client => {
+      const initial = client.name.charAt(0).toUpperCase();
+      const platformsHTML = client.platforms.map(p => `<span class="platform-badge">${p}</span>`).join('');
+      const platformData = client.platforms.map(p => p.toLowerCase()).join(',');
+      const logoPath = `${basePath}assets/clients/${client.logo}`;
 
-      // Filter by section (popular, recent, all)
-      if (section !== 'all') {
-        clientsToRender = clientDatabase.filter(c => c.section === section || c.section === 'all');
-      }
-
-      clientsToRender.forEach(client => {
-        const initial = client.name.charAt(0).toUpperCase();
-        const platformsHTML = client.platforms.map(p => `<span class="platform-badge">${p}</span>`).join('');
-        const platformData = client.platforms.map(p => p.toLowerCase()).join(',');
-        const logoPath = `${basePath}assets/clients/${client.logo}`;
-
-        const cardHTML = `
-          <article class="client-card" 
-                   data-name="${client.name}" 
-                   data-description="${client.desc}" 
-                   data-edition="${client.edition}" 
-                   data-platform="${platformData}" 
-                   data-category="${client.category}">
-            <div class="client-card-header">
-              <div class="client-logo" style="--logo-color:${client.color};">
-                <span class="logo-initial">${initial}</span>
-                <img src="${logoPath}" alt="${client.name} logo" loading="lazy" onerror="this.remove()" onload="this.previousElementSibling.remove()">
-              </div>
-              <div class="client-card-title">
-                <h3>${client.name}</h3>
-                <span class="edition-badge">${client.editionLabel}</span>
-              </div>
+      const cardHTML = `
+        <article class="client-card" 
+                 data-name="${client.name}" 
+                 data-description="${client.desc}" 
+                 data-edition="${client.edition}" 
+                 data-platform="${platformData}" 
+                 data-category="${client.category}">
+          <div class="client-card-header">
+            <div class="client-logo" style="--logo-color:${client.color};">
+              <span class="logo-initial">${initial}</span>
+              <img src="${logoPath}" alt="${client.name} logo" loading="lazy" onerror="this.remove()" onload="this.previousElementSibling.remove()">
             </div>
-            <p class="client-card-description">${client.desc}</p>
-            <div class="client-badges">${platformsHTML}</div>
-            <a href="${basePath}clients/${client.id}" class="btn btn-secondary">View Details</a>
-          </article>
-        `;
-        container.insertAdjacentHTML('beforeend', cardHTML);
-      });
+            <div class="client-card-title">
+              <h3>${client.name}</h3>
+              <span class="edition-badge">${client.editionLabel}</span>
+            </div>
+          </div>
+          <p class="client-card-description">${client.desc}</p>
+          <div class="client-badges">${platformsHTML}</div>
+          <a href="${basePath}clients/${client.id}" class="btn btn-secondary">View Details</a>
+        </article>
+      `;
+      container.insertAdjacentHTML('beforeend', cardHTML);
     });
-  }
+  });
+}
 
-  // Render cards immediately
-  renderClientCards();
+// Render cards immediately
+renderClientCards();
 
   /* ---------- 1. Mobile navigation ---------- */
   const hamburger = document.querySelector('.hamburger');
