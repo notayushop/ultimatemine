@@ -3,4 +3,4 @@ Allow: /
 Disallow: /clients/client-template
 Disallow: /404.html
 
-Sitemap: https://ultimatemine.in/sitemap.xml
+Sitemap: https://mc.ultimatemine.in/sitemap.xml
