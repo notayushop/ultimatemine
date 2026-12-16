@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Lunar Client",
+    "logo": "assets/lunar-logo.png",
+    "url": "clients/lunar-client.html"
+  },
+  {
+    "name": "Apollon Client",
+    "logo": "assets/apollon-logo.png",
+    "url": "clients/apollon-client.html"
+  }
+]
