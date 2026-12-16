@@ -8,5 +8,25 @@
     "name": "Apollon Client",
     "logo": "assets/clients/apollon-logo.png",
     "url": "clients/apollon-client.html"
-  }
+  },
+  {
+    "name": "real-ragdolls",
+    "logo": "assets/clients/ragdolls.png",
+    "url": "clients/real-ragdolls.html"
+  },
+  {
+    "name": "Gatyo Client",
+    "logo": "assets/clients/gatyo-client.png",
+    "url": "clients/gatyo-client.html"
+  },
+  {
+    "name": "Avengers",
+    "logo": "assets/clients/avengers.png",
+    "url": "clients/avengers.html"
+  },
+  {
+    "name": "Night Vision",
+    "logo": "assets/clients/nv.png",
+    "url": "clients/night-vision.html"
+  },
 ]
