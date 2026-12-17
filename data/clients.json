@@ -28,5 +28,10 @@
     "name": "Night Vision",
     "logo": "assets/clients/nv.png",
     "url": "clients/night-vision.html"
+  },
+  {
+    "name": "Java Combat",
+    "logo": "assets/clients/java-combat.png",
+    "url": "clients/java-combat.html"
   }
 ]
